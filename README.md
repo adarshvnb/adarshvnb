@@ -1,9 +1,9 @@
 # Hi, I'm Adarsh 👋
 
-CS student at JAIN Online and currently working as IT Support at Al Madina Group in UAE. I'm learning how AI and LLMs work, and building small projects along the way.
+CS student at JAIN Online and currently working as IT Support at Al Madina Group UAE. I'm learning how AI and LLMs work, and building small projects along the way.
 
 ## Currently
-- Working as IT Support at Al Madina Group
+- Working as IT Support at Al Madina Group UAE
 - Studying CS at JAIN Online (Semester II)
 
 ## Currently learning
