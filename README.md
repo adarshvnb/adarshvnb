@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Adarsh 👋
 
-<!--
-**adarshvnb/adarshvnb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student at JAIN Online (Semester II), based in the UAE. I'm learning how AI and LLMs work, and building small projects along the way.
 
-Here are some ideas to get you started:
+## Currently learning
+- Relational Database Systems
+- Operating Systems
+- AI / LLM fundamentals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Artificial Intelligence
+- Building useful tools for everyday life
+- Personal finance and automation
+
+## Goals
+- Build a strong foundation in computer science
+- Ship small projects regularly and learn in public
